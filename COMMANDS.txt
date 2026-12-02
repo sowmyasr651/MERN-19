@@ -1,0 +1,12 @@
+# Backend
+npm init -y
+npm install express mongoose cors dotenv bcryptjs jsonwebtoken
+npm install -D nodemon
+
+# Frontend (create from parent folder)
+npm create vite@latest client -- --template react
+cd client
+npm install
+npm install bootstrap
+npm run dev
+
